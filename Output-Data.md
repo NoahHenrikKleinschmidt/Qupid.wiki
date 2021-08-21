@@ -18,3 +18,4 @@ The qpcr package offers great versatility with regard to output formatting. Pre-
 | ...    | ...   | ...   |
 
 To change between these two formats you may use `Mode of analysis` setting.
+![image](https://user-images.githubusercontent.com/89252165/130322866-2a804ca6-6764-47dd-a45d-3055e0778b79.png)
