@@ -1,0 +1,1 @@
+The mode of analysis is further described in the wiki page Output Data
