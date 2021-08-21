@@ -1,1 +1,1 @@
-The mode of analysis is further described in the wiki page Output Data
+The mode of analysis is further described in the wiki page [Output Data](https://github.com/NoahHenrikKleinschmidt/qpcr-Analyser/wiki/Output-Data)
